@@ -1,0 +1,25 @@
+{
+  "name": "rate-limit-lab",
+  "version": "1.0.0",
+  "description": "LAB 4: Cloudflare WAF & Rate Limiting Practice - JavaScript Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "cloudflare",
+    "waf",
+    "rate-limiting",
+    "express",
+    "security"
+  ],
+  "author": "IT Lab Instructor",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
